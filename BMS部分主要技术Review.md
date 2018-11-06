@@ -20,9 +20,12 @@ SOC即State Of Charge的缩写，代表着荷电状态，也就是我们所说�
   
 ### 超声波分析法[8]  
 来自德国的Gold Lukas等人提出了一种创新的SOC测定方法，是一种基于锂电池化学反应原理的物理测量方法，即超声波测量法。我们知道，在锂电池充电过程中，Li+离子脱离正极与石墨晶体组成的负极结合，嵌入晶格，会导致石墨晶体产生一定膨胀，进而影响间隙率。超声波通过感知间隙率的变化来精确地测定SOC状态。下图为Li电池化学变化示意图：![](https://github.com/SUSTC-XLAB/Battery/blob/master/image/锂电池原理.jpg)  
-Lukas等人通过对soc=1与soc≈0的电池发出一个200KHz的超声波脉冲，得到了如下的反馈波图，第二个图时第一个图经过平滑处理后的图像，我们可以看出有两种脉冲区域，且第一个脉冲区域与soc的变化无关。对于第二个脉冲区域soc=1的波强度明显大于soc≈0的波强度。![](https://github.com/SUSTC-XLAB/Battery/blob/master/image/超声法脉冲信号.jpg)  
-根据上述结果，不难推测第二脉冲区域的强度与soc成正比，因此Lukas等人对不同的soc状态进行超声波测试，如下图所示。我们可以看出soc与第二脉冲区域波强度(signal height)成正比，与延时时间(delay time)成反比。![](https://github.com/SUSTC-XLAB/Battery/blob/master/image/超声法soc脉冲变化.jpg)  
-通过对这些不同变量关系进行一定的优化拟合，便可以对soc进行测定估计。最后附上Lukas等人超声波测定的结构图：![](https://github.com/SUSTC-XLAB/Battery/blob/master/image/超声法结构图.jpg)  
+Lukas等人通过对soc=1与soc≈0的电池发出一个200KHz的超声波脉冲，得到了如下的反馈波图，第二个图时第一个图经过平滑处理后的图像，我们可以看出有两种脉冲区域，且第一个脉冲区域与soc的变化无关。对于第二个脉冲区域soc=1的波强度明显大于soc≈0的波强度。  
+![](https://github.com/SUSTC-XLAB/Battery/blob/master/image/超声法脉冲信号.jpg)  
+根据上述结果，不难推测第二脉冲区域的强度与soc成正比，因此Lukas等人对不同的soc状态进行超声波测试，如下图所示。我们可以看出soc与第二脉冲区域波强度(signal height)成正比，与延时时间(delay time)成反比。  
+![](https://github.com/SUSTC-XLAB/Battery/blob/master/image/超声法soc脉冲变化.jpg)  
+通过对这些不同变量关系进行一定的优化拟合，便可以对soc进行测定估计。最后附上Lukas等人超声波测定的结构图：  
+![](https://github.com/SUSTC-XLAB/Battery/blob/master/image/超声法结构图.jpg)  
   
 ### 线性模型法  
 ……  
