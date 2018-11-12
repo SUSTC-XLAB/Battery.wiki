@@ -26,6 +26,8 @@ Lukas等人通过对soc=1与soc≈0的电池发出一个200KHz的超声波脉冲
 ![](https://github.com/SUSTC-XLAB/Battery/blob/master/image/超声法soc脉冲变化.jpg)  
 通过对这些不同变量关系进行一定的优化拟合，便可以对soc进行测定估计。最后附上Lukas等人超声波测定的结构图：  
 ![](https://github.com/SUSTC-XLAB/Battery/blob/master/image/超声法结构图.jpg)  
+### 开路电压法  
+充电/放电后的电池经过长时间静置，待其内部稳定后，电池的端电压与SOC有相对固定的函数关系，所以可以根据开路电压测定电池SOC。
   
 ### 线性模型法  
 ……  
