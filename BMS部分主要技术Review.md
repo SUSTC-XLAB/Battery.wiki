@@ -27,14 +27,27 @@ Lukas等人通过对soc=1与soc≈0的电池发出一个200KHz的超声波脉冲
 通过对这些不同变量关系进行一定的优化拟合，便可以对soc进行测定估计。最后附上Lukas等人超声波测定的结构图：  
 ![](https://github.com/SUSTC-XLAB/Battery/blob/master/image/超声法结构图.jpg)  
 ### 开路电压法  
-充电/放电后的电池经过长时间静置，待其内部稳定后，电池的端电压与SOC有相对固定的函数关系，所以可以根据开路电压测定电池SOC。  
-![](https://github.com/SUSTC-XLAB/Battery/blob/master/image/电压与soc.PNG)
-  
-### 线性模型法  
-……  
+![](https://github.com/SUSTC-XLAB/Battery/blob/master/image/OCV恢复曲线.PNG)  
+上图为电池OCV恢复曲线。由上图可知：充电/放电后的电池经过长时间静置，待其内部稳定后，电池的端电压（OCV）与SOC有相对固定的函数关系，所以可以根据开路电压测定电池SOC。  
+![](https://github.com/SUSTC-XLAB/Battery/blob/master/image/电压与soc.PNG)  
+开路电压法简单易行，但是需要长时间静置，限制了使用条件。而且，对于磷酸铁锂电池而言极化效应明显，极化电压影响大，导致结果误差较大。因此，开路电压法一般用于与其他方法结合使用，作为修正的方法。且使用时静止时间应不小于30s，适用于脉冲放电场合，且电压采样频率不能太低[9]。
+### 线性模型法[10]  
+线性模型法是根据当前时刻电流 Ik、端电压 Uk、SOC 变化量△SOCk，以及上一时刻的荷电状态 SOCk-1 等电池参数建立相应的线性方程，其方程如下:    
+![](https://github.com/SUSTC-XLAB/Battery/blob/master/image/线性法公式.PNG)  
+其中，SOCk 是当前时刻的 SOC；系数 β0～β3 可根据参考数据通过最小二乘法辨识得到。  
+该方法适用于电流较小和 SOC 变化缓慢的情况，理论上来说采用线性模型法估算 SOC 适用于各种类型的电池，且对测量误差和不准确的初始条件具有较高的鲁棒性。但对非线性特性的电池精度低，由于动力电池在工作过程中具有高度的非线性，所以在实际应用中有很大局限性。  
   
 ### 卡尔曼滤波法  
-……  
+卡尔曼滤波器是Kalman于1960年提出的一种针对动力系统的状态以最小方差为目标的最优化自回归数据处理算法来做最有估计的方法。Gregory将这个方法用于估算SOC。SOC为系统状态Xk的分量，控制输入uk中包：含电流、温度等参数。系统输出yk为电池模型计算的负载电压。系统噪声wk、测量噪声vk均为Gauss型白噪声[11]。   
+系统状态方程：  
+x( k + 1) = f( xk，uk ) + wk  
+测量方程为:  
+yk = g( xk，uk ) + vk  
+上式: x( k + 1)表示系统当前的状态向量；f( xk，uk ) ，g( xk，uk )是系统的非线性方程表达式；uk表示系统在 k时刻的输入量；yk是系统k时刻的输出量。SOC包含在系统状态方程的状态量Xk中。如果想对SOC与SOH同时估计，重庆大学邓涛等人提出了一种双卡尔曼滤波法，他们也对具体的迭代过程做了详细的数学描述，值得参考[12]。  
+王建南等人提出了一种改进的卡尔曼滤波法，将卡尔曼滤波法与开路电压法结合得出较好的估算精度，算法流程图与SOC估算拟合曲线图如下[13]：   
+![](https://github.com/SUSTC-XLAB/Battery/blob/master/image/算法流程图.PNG) ![](https://github.com/SUSTC-XLAB/Battery/blob/master/image/SOC拟合曲线.PNG)  
+卡尔曼滤波法克服了按时积分法的误差累积效应，且对初始误差要求不高，计算结果收敛较快。该方法的误差主要来源于以下三个方面：1.电池随着时间的变化，即模型时变性。2.模型某些物理特征是非线性的，建立准确的数学模型较难。3.噪声的近似处理问题，对噪声模型做了假设，但实际中假设条件可能难以成立。  
+卡尔曼滤波法更适用于电流波动比较剧烈的混合动力汽车电池SOC估计。
 
 ***
   
@@ -50,4 +63,10 @@ Lukas等人通过对soc=1与soc≈0的电池发出一个200KHz的超声波脉冲
 [5] [项宇, 刘春光, 苏建强,等. 基于BP神经网络的动力电池SOC预测模型与优化[J]. 电源技术, 2013, 37(6):963-965.](http://xueshu.baidu.com/s?wd=paperuri%3A%2893b8e655426dbd162f16a7070d20efee%29&filter=sc_long_sign&tn=SE_xueshusource_2kduw22v&sc_vurl=http%3A%2F%2Fwww.doc88.com%2Fp-2708100104884.html&ie=utf-8&sc_us=13985539021373406898)  
 [6] [蔡信, 李波, 汪宏华,等. 基于神经网络模型的动力电池SOC估计研究[J]. 机电工程, 2015, 32(1):128-132.](http://xueshu.baidu.com/s?wd=paperuri%3A%2831ca2cdd01e60bf96e83736f562d554e%29&filter=sc_long_sign&tn=SE_xueshusource_2kduw22v&sc_vurl=http%3A%2F%2Fwww.doc88.com%2Fp-2069500651443.html&ie=utf-8&sc_us=16398197825031005186)  
 [7] [电动汽车主从分布式电池管理系统设计_张传伟](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/电动汽车主从分布式电池管理系统设计_张传伟.pdf)  
-[8] Gold L, Bach T, Virsik W, et al. Probing lithium-ion batteries' state-of-charge using ultrasonic transmission – Concept and laboratory testing[J]. Journal of Power Sources, 2017, 343(C):536-544.
+[8] Gold L, Bach T, Virsik W, et al. Probing lithium-ion batteries' state-of-charge using ultrasonic transmission – Concept and laboratory testing[J]. Journal of Power Sources, 2017, 343(C):536-544.  
+[9] [汪奂伶,侯朝勇,贾学翠,许守平.电化学储能电池荷电状态(SOC)估算技术对比分析[J].电器与能效管理技术,2017(05):76-83.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/电化学储能电池荷电状态_SOC_估算技术对比分析_汪奂伶.pdf)  
+[10] [李亚林.动力电池荷电状态估算方法浅析[J].汽车实用技术,2017(18):120-121+124.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/动力电池荷电状态估算方法浅析_李亚林.pdf)  
+[11] [刘博鑫,李军.锂电池SOC研究综述[J].汽车工业研究,2018(10):43-48.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/锂电池SOC研究综述_刘博鑫.pdf)  
+[12] [邓涛,罗卫兴,李志飞,罗俊林.双卡尔曼滤波法估计电动汽车电池健康状态[J].电池,2018,48(02):95-99.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/双卡尔曼滤波法估计电动汽车电池健康状态_邓涛.pdf)  
+[13] [王建南.基于改进卡尔曼滤波算法的光伏电池剩余电量估算[J].物联网技术,2017,7(11):58-59+62.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/基于改进卡尔曼滤波算法的光伏电池剩余电量估算_王建南.pdf)
+
