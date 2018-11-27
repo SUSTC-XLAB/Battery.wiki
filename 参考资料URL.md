@@ -20,4 +20,5 @@
 * [王建南.基于改进卡尔曼滤波算法的光伏电池剩余电量估算[J].物联网技术,2017,7(11):58-59+62.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/基于改进卡尔曼滤波算法的光伏电池剩余电量估算_王建南.pdf)  
 * [李志扬,陈雨飞,吕帅帅,鲁文凡,倪红军.锂电池组均衡方式的研究现状[J].电源技术,2018,42(09):1404-1407.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/锂电池组均衡方式的研究现状_李志扬.pdf)  
 * [《浅谈电池管理系统的被动与主动均衡》作者：石振懿 文章来源：AI《汽车制造业》 发布时间：2017-12-29 ](http://www.vogel.com.cn/top/2016/qcjs_xnyqc/article_view.html?id=538164)  
-* [【誉辰自动化·高工产品】动力电池主动均衡典型方法，文章出处：【微信号：gh_a6b91417f850，微信公众号：高工锂电技术与应用】](http://www.elecfans.com/d/671100.html)
+* [【誉辰自动化·高工产品】动力电池主动均衡典型方法，文章出处：【微信号：gh_a6b91417f850，微信公众号：高工锂电技术与应用】](http://www.elecfans.com/d/671100.html)  
+* [什么事BMS的核心技术？——林建](http://www.360doc.com/content/17/0401/12/811743_642046323.shtml)
