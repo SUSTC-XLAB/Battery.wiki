@@ -117,4 +117,5 @@ I2C（Inter-IC）总线10多年前由Philips公司推出，是近年来在微电
 [邓长征, 赵侠, 张晓燕. 基于STM32的电池管理系统的研究与设计[J]. 科学技术与工程, 2018(21).](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/基于STM32的电池管理系统的研究与设计_邓长征.pdf)  
 [王秋霞. 基于MCS_D2P的动力锂电池管理系统主控软件[J].深圳大学学报理工版,2018.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/基于MCS_D2P的动力锂电池管理系统主控软件_王秋霞.pdf)  
 [仇士玉, 王娟. 基于单片机的纯电动汽车电池管理系统设计[J]. 电子测试, 2018.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/基于单片机的纯电动汽车电池管理系统设计_仇士玉.pdf)  
-[对CAN、USART、SPI、SCI等常见总线的简单介绍](https://blog.csdn.net/csshuke/article/details/78809982)
+[对CAN、USART、SPI、SCI等常见总线的简单介绍](https://blog.csdn.net/csshuke/article/details/78809982)  
+[韦克城,王宝锋,陈凯欣,司雨晨,肖仪卓.微型电动旋翼无人机电池管理系统设计与实现[J].国外电子测量技术,2018(10):109-112.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/微型电动旋翼无人机电池管理系统设计与实现_韦克城_王宝锋_陈凯欣_司雨晨_肖仪卓.pdf)
