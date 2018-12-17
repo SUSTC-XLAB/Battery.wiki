@@ -111,11 +111,11 @@ I2C（Inter-IC）总线10多年前由Philips公司推出，是近年来在微电
 ## 温度采集电路
 ## 电流采集电路  
 # 参考资料  
-[胡青松, 吴定国, 胡攀攀. 基于ISL78600高精度BMS数据采集系统设计[J]. 电源技术, 2018.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/基于ISL78600高精度BMS数据采集系统设计_胡青松.pdf)  
-[李顶根，唐晓峰，刘士杰. 基于CAN通信的电动汽车BMS测试平台设计[J]. 电源技术, 2018.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/基于CAN通信的电动汽车BMS测试平台设计_李顶根.pdf)  
-[辛喆, 葛元月, 薄伟, et al. 基于单片机的纯电动汽车电池管理系统设计[J]. 农业工程学报, 2014, 30(12):163-170.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/基于单片机的纯电动汽车电池管理系统设计.pdf)  
-[邓长征, 赵侠, 张晓燕. 基于STM32的电池管理系统的研究与设计[J]. 科学技术与工程, 2018(21).](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/基于STM32的电池管理系统的研究与设计_邓长征.pdf)  
-[王秋霞. 基于MCS_D2P的动力锂电池管理系统主控软件[J].深圳大学学报理工版,2018.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/基于MCS_D2P的动力锂电池管理系统主控软件_王秋霞.pdf)  
-[仇士玉, 王娟. 基于单片机的纯电动汽车电池管理系统设计[J]. 电子测试, 2018.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/基于单片机的纯电动汽车电池管理系统设计_仇士玉.pdf)  
-[对CAN、USART、SPI、SCI等常见总线的简单介绍](https://blog.csdn.net/csshuke/article/details/78809982)  
-[韦克城,王宝锋,陈凯欣,司雨晨,肖仪卓.微型电动旋翼无人机电池管理系统设计与实现[J].国外电子测量技术,2018(10):109-112.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/微型电动旋翼无人机电池管理系统设计与实现_韦克城_王宝锋_陈凯欣_司雨晨_肖仪卓.pdf)
+[[1] 胡青松, 吴定国, 胡攀攀. 基于ISL78600高精度BMS数据采集系统设计[J]. 电源技术, 2018.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/基于ISL78600高精度BMS数据采集系统设计_胡青松.pdf)  
+[[2] 李顶根，唐晓峰，刘士杰. 基于CAN通信的电动汽车BMS测试平台设计[J]. 电源技术, 2018.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/基于CAN通信的电动汽车BMS测试平台设计_李顶根.pdf)  
+[[3] 辛喆, 葛元月, 薄伟, et al. 基于单片机的纯电动汽车电池管理系统设计[J]. 农业工程学报, 2014, 30(12):163-170.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/基于单片机的纯电动汽车电池管理系统设计.pdf)  
+[[4] 邓长征, 赵侠, 张晓燕. 基于STM32的电池管理系统的研究与设计[J]. 科学技术与工程, 2018(21).](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/基于STM32的电池管理系统的研究与设计_邓长征.pdf)  
+[[5] 王秋霞. 基于MCS_D2P的动力锂电池管理系统主控软件[J].深圳大学学报理工版,2018.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/基于MCS_D2P的动力锂电池管理系统主控软件_王秋霞.pdf)  
+[[6] 仇士玉, 王娟. 基于单片机的纯电动汽车电池管理系统设计[J]. 电子测试, 2018.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/基于单片机的纯电动汽车电池管理系统设计_仇士玉.pdf)  
+[[7] 对CAN、USART、SPI、SCI等常见总线的简单介绍](https://blog.csdn.net/csshuke/article/details/78809982)  
+[[8] 韦克城,王宝锋,陈凯欣,司雨晨,肖仪卓.微型电动旋翼无人机电池管理系统设计与实现[J].国外电子测量技术,2018(10):109-112.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/微型电动旋翼无人机电池管理系统设计与实现_韦克城_王宝锋_陈凯欣_司雨晨_肖仪卓.pdf)
