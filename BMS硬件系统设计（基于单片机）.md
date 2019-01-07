@@ -179,4 +179,5 @@ CAN总线特点：(1) 数据通信没有主从之分，任意一个节点可以�
 [[6] 仇士玉, 王娟. 基于单片机的纯电动汽车电池管理系统设计[J]. 电子测试, 2018.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/基于单片机的纯电动汽车电池管理系统设计_仇士玉.pdf)  
 [[7] 对CAN、USART、SPI、SCI等常见总线的简单介绍](https://blog.csdn.net/csshuke/article/details/78809982)  
 [[8] 韦克城,王宝锋,陈凯欣,司雨晨,肖仪卓.微型电动旋翼无人机电池管理系统设计与实现[J].国外电子测量技术,2018(10):109-112.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/微型电动旋翼无人机电池管理系统设计与实现_韦克城_王宝锋_陈凯欣_司雨晨_肖仪卓.pdf)  
-[[9] 贾利浦,郑帅,孙春峰.一种基于分布式电池管理系统的电路设计[J].科技风,2018(25):8-9.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/一种基于分布式电池管理系统的电路设计_贾利浦.pdf)
+[[9] 贾利浦,郑帅,孙春峰.一种基于分布式电池管理系统的电路设计[J].科技风,2018(25):8-9.](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/一种基于分布式电池管理系统的电路设计_贾利浦.pdf)  
+[[10] 基于深度网络的电池管理系统设计 冯绎铭, 王思源，丁雷](https://github.com/SUSTC-XLAB/Battery/blob/master/doc/基于深度网络的电池管理系统设计_冯绎铭.pdf)
